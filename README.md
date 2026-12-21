@@ -1,6 +1,6 @@
 # My Portfolio Website
 
-**[View the recruiter portfolio](https://deepali-sachan-projects.lushjaguar512.chatgpt.site/)**
+**[View the recruiter portfolio](https://deepalisachan04.github.io/)**
 
 This repository contains the source code for my personal portfolio site.  The website showcases information about me, including my background, skills, projects and contact details, in a clean and responsive design.
 
